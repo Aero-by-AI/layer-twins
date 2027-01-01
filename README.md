@@ -16,6 +16,14 @@
 
 <p align="center"><sub>Qwen4-35B-A3B: 40 layers with 256 experts each. The lighter the square, the more experts of the two layers have a pair.</sub></p>
 
+<a id="about-the-method"></a>
+
+## About the method: exploratory experimentation
+
+The studies and tests in this repository are done by *exploratory experimentation*: they start from an initial concept, not from ready-made theory, and follow what the experiments show. You cannot reach a completely new place with a manual that already tells you what the road is like and how it works.
+
+So you will find fanciful names and analogies inside scientific parts, sometimes for things that already have a technical name. Here, for example, *layer twins* are experts of different layers that match each other. The name shows how the idea was explored. What supports each result is the measurements, controls and limits written next to it.
+
 ## What you can see
 
 - **The grid:** for every two layers, how many experts have a pair.
